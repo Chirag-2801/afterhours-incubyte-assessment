@@ -35,7 +35,7 @@ uvicorn app.main:app --reload
 The API runs at `http://localhost:8000`; interactive API docs are at `http://localhost:8000/docs`. On first run, SQLite creates `backend/events.db` and seeds sample events plus a local admin account:
 
 - Email: `admin@chirag.dev`
-- Password: `ChiragDemo2026!`
+- Password: set a local demo password before running the app.
 
 This is a demo credential for local development. Change it before any public deployment. Set `JWT_SECRET` and optionally `DATABASE_PATH` in the environment for deployment or isolated test databases.
 
